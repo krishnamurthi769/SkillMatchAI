@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/SkillMatchAI/static/css/main.91fcb6bb.css",
+    "main.js": "/SkillMatchAI/static/js/main.9cdfb43a.js",
+    "index.html": "/SkillMatchAI/index.html",
+    "main.91fcb6bb.css.map": "/SkillMatchAI/static/css/main.91fcb6bb.css.map",
+    "main.9cdfb43a.js.map": "/SkillMatchAI/static/js/main.9cdfb43a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.91fcb6bb.css",
+    "static/js/main.9cdfb43a.js"
+  ]
+}
